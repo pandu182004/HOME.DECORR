@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Decor - Premium Home Furnishings</title>
+    <!-- Google Fonts - Poppins and Merriweather -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav__header">
+            <div class="nav__logo">
+                <a href="#" class="logo">HOME DECOR</a>
+            </div>
+            <div class="nav__menu__btn" id="nav-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#deals">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav__search" id="nav-search">
+            <input type="text" placeholder="Search premium furniture..." id="search-input">
+            <span id="search-icon"><i class="fas fa-search"></i></span>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header__container" id="home">
+        <div class="header__image">
+            <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop" alt="Luxurious modern living room with elegant furniture and natural lighting">
+        </div>
+        <div class="header__content">
+            <div>
+                <h1>Transform Your Living Space</h1>
+                <p>Discover our curated collection of premium furniture and decor pieces that bring elegance and sophistication to your home</p>
+                <a href="#products" class="header__btn">Explore Collection</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Deals Section -->
+    <section class="section__container deals__container" id="deals">
+        <h2 class="section__header">Featured Collections</h2>
+        <p class="section__description">Exclusive pieces and limited-time offers on our premium selection</p>
+
+        <div class="deals__grid">
+            <div class="deals__card">
+                <img src="https://images.pexels.com/photos/1571463/pexels-photo-1571463.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Elegant modern sofa in neutral tones with premium fabric upholstery">
+                <div class="deals__content">
+                    <h4>Modern Lounge Collection</h4>
+                    <p>Premium sofas and seating with 25% off - Transform your living space with comfort and style</p>
+                    <a href="#" class="deals__btn">Shop Collection</a>
+                </div>
+            </div>
+            <div class="deals__card">
+                <img src="https://images.pexels.com/photos/1080721/pexels-photo-1080721.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Beautiful dining room setup with wooden table and designer chairs">
+                <div class="deals__content">
+                    <h4>Dining Excellence</h4>
+                    <p>Complete dining sets with complimentary designer accessories - Perfect for entertaining</p>
+                    <a href="#" class="deals__btn">Shop Collection</a>
+                </div>
+            </div>
+            <div class="deals__card">
+                <img src="https://images.pexels.com/photos/1571471/pexels-photo-1571471.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Luxurious bedroom with premium bedding and elegant furniture">
+                <div class="deals__content">
+                    <h4>Bedroom Sanctuary</h4>
+                    <p>Create your perfect retreat with our bedroom collection - 20% off complete bedroom sets</p>
+                    <a href="#" class="deals__btn">Shop Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section__container about__container" id="about">
+        <div class="about__grid">
+            <div class="about__content">
+                <div class="about__card">
+                    <h3>20+ Years</h3>
+                    <h4>of Luxury Craftsmanship</h4>
+                    <p>Our master artisans combine time-honored techniques with contemporary design philosophy to create furniture pieces that stand the test of time. Each piece is carefully crafted with attention to detail and premium materials.</p>
+                    <div class="about__features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Premium Materials</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-tools"></i>
+                            <span>Expert Craftsmanship</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>White Glove Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about__img">
+                <img src="https://images.pexels.com/photos/6045043/pexels-photo-6045043.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop" alt="Master craftsman working on premium wooden furniture in professional workshop">
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section__container product__section" id="products">
+        <h2 class="section__header">Signature Collection</h2>
+        <p class="section__description">Handpicked premium pieces that define luxury living</p>
+
+        <div class="product__filter">
+            <button class="filter-btn active" data-filter="all">All Products</button>
+            <button class="filter-btn" data-filter="seating">Seating</button>
+            <button class="filter-btn" data-filter="tables">Tables</button>
+            <button class="filter-btn" data-filter="storage">Storage</button>
+            <button class="filter-btn" data-filter="lighting">Lighting</button>
+        </div>
+
+        <div class="product__grid">
+            <div class="product__card" data-category="seating">
+                <div class="product__image">
+                    <img src="https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Luxury velvet armchair in deep emerald green with gold accents">
+                    <div class="product__overlay">
+                        <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product__info">
+                    <h4>Premium Velvet Armchair</h4>
+                    <p class="product__description">Handcrafted with Italian velvet upholstery</p>
+                    <p class="product__price">$1,849 <span class="product__original">$2,299</span></p>
+                    <div class="product__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(24 reviews)</span>
+                    </div>
+                    <div class="product__actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product__card" data-category="tables">
+                <div class="product__image">
+                    <img src="https://images.pexels.com/photos/1571452/pexels-photo-1571452.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Modern oak coffee table with geometric metal base and clean lines">
+                    <div class="product__overlay">
+                        <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product__info">
+                    <h4>Designer Oak Coffee Table</h4>
+                    <p class="product__description">Solid oak with brushed steel accents</p>
+                    <p class="product__price">$1,299</p>
+                    <div class="product__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(18 reviews)</span>
+                    </div>
+                    <div class="product__actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product__card" data-category="storage">
+                <div class="product__image">
+                    <img src="realistic-modern-interior-design.jpg" alt="Contemporary walnut bookshelf with asymmetrical design and premium finish">
+                    <div class="product__overlay">
+                        <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product__info">
+                    <h4>Walnut Display Bookshelf</h4>
+                    <p class="product__description">Contemporary asymmetrical design</p>
+                    <p class="product__price">$2,199</p>
+                    <div class="product__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(31 reviews)</span>
+                    </div>
+                    <div class="product__actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product__card" data-category="lighting">
+                <div class="product__image">
+                    <img src="beautiful-rendering-steel-object.jpg" alt="Designer floor lamp with adjustable brass arms and matte black finish">
+                    <div class="product__overlay">
+                        <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product__info">
+                    <h4>Adjustable Designer Lamp</h4>
+                    <p class="product__description">Brass and steel construction with LED</p>
+                    <p class="product__price">$649 <span class="product__original">$799</span></p>
+                    <div class="product__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(15 reviews)</span>
+                    </div>
+                    <div class="product__actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product__card" data-category="tables">
+                <div class="product__image">
+                    <img src="https://images.pexels.com/photos/1571468/pexels-photo-1571468.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Elegant marble dining table with sophisticated base design">
+                    <div class="product__overlay">
+                        <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product__info">
+                    <h4>Sectional sofa set</h4>
+                    <p class="product__description">Modular design with premium cushions</p>
+                    <p class="product__price">$3,299</p>
+                    <div class="product__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(42 reviews)</span>
+                    </div>
+                    <div class="product__actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product__card" data-category="seating">
+                <div class="product__image">
+                    <img src="https://images.pexels.com/photos/1571450/pexels-photo-1571450.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Modern sectional sofa in neutral fabric with premium comfort">
+                    <div class="product__overlay">
+                        <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                        <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product__info">
+                    <h4>Bedroom set up</h4>
+                    <p class="product__description">Cozy modern bedroom with bed and accent wall </p>
+                    <p class="product__price">$4,599</p>
+                    <div class="product__rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(38 reviews)</span>
+                    </div>
+                    <div class="product__actions">
+                        <button class="add-to-cart">Add to Cart</button>
+                        <button class="quick-view">Quick View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="section__container cart__container" id="cart-section">
+        <div class="cart__header">
+            <h2 class="section__header">Shopping Cart (<span id="cart-count">0</span>)</h2>
+            <button class="clear-cart-btn" id="clear-cart">Clear Cart</button>
+        </div>
+        
+        <div class="cart__content">
+            <ul class="cart__list" id="cart-list">
+                <!-- Cart items will be populated by JavaScript -->
+            </ul>
+            <div class="cart__empty" id="cart-empty">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Your cart is empty</h3>
+                <p>Discover our premium collection and add some luxury to your home</p>
+                <a href="#products" class="btn">Start Shopping</a>
+            </div>
+        </div>
+
+        <div class="cart__summary" id="cart-summary">
+            <div class="cart__total">
+                <div class="total-row">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal">$0</span>
+                </div>
+                <div class="total-row">
+                    <span>Shipping:</span>
+                    <span>Free</span>
+                </div>
+                <div class="total-row total-final">
+                    <span>Total:</span>
+                    <span id="cart-total">$0</span>
+                </div>
+                <button class="checkout-btn">Secure Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="contact">
+        <div class="section__container footer__container">
+            <div class="footer__col">
+                <div class="footer__logo">
+                    <a href="#" class="logo">HOME DECOR</a>
+                </div>
+                <p>Transforming homes with exquisite design and unparalleled craftsmanship since 2003. Your luxury lifestyle destination.</p>
+                <div class="footer__socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Collections</h4>
+                <ul class="footer__links">
+                    <li><a href="#">Living Room</a></li>
+                    <li><a href="#">Bedroom</a></li>
+                    <li><a href="#">Dining Room</a></li>
+                    <li><a href="#">Home Office</a></li>
+                    <li><a href="#">Outdoor Living</a></li>
+                    <li><a href="#">Lighting</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Customer Care</h4>
+                <ul class="footer__links">
+                    <li><a href="#">About Luxe Decor</a></li>
+                    <li><a href="#">Design Consultation</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">Warranty</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Contact Us</h4>
+                <ul class="footer__links">
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> 456 Luxury Lane, Design District, NY 10014</a></li>
+                    <li><a href="#"><i class="fas fa-phone"></i> +1 (555) 987-6543</a></li>
+                    <li><a href="#"><i class="fas fa-envelope"></i> hello@luxedecor.com</a></li>
+                    <li><a href="#"><i class="fas fa-clock"></i> Mon-Sat: 10AM-8PM EST</a></li>
+                </ul>
+                <div class="newsletter">
+                    <h5>Stay Updated</h5>
+                    <div class="newsletter__form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bar">
+            <div class="footer__bar__content">
+                <p>&copy; 2024 Luxe Decor. All rights reserved. | Privacy Policy | Terms of Service</p>
+                <div class="payment__methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modal for Quick View -->
+    <div class="modal" id="quick-view-modal">
+        <div class="modal__content">
+            <span class="modal__close">&times;</span>
+            <div class="modal__body">
+                <div class="modal__image">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal__info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                    <p class="modal__price" id="modal-price"></p>
+                    <div class="modal__rating" id="modal-rating"></div>
+                    <div class="modal__actions">
+                        <button class="add-to-cart-modal btn">Add to Cart</button>
+                        <button class="wishlist-modal btn btn-outline">Add to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
